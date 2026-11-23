@@ -1,2 +1,36 @@
 <?php
 
+require_once 'autoloader.php';
+require_once 'config/config.php';
+
+session_start();
+use Controllers\UsersController;
+use Controllers\HomeController;
+
+$requestUrl = $_GET['url'] ?? '';
+$urlParts = explode('/', trim($requestUrl, '/')); // Split the URL into parts
+
+
+$routes = [
+    '' => ['controller' => HomeController::class, 'action' => 'index'],
+    'register-create' => ['controller' => UsersController::class, 'action' => 'createUser'],
+    'register-store' => ['controller' => UsersController::class, 'action' => 'storeUser'],
+];
+
+$route = $urlParts[0] ?? '';
+
+
+if (array_key_exists($route, $routes)) {
+    $controller = $routes[$route]['controller'];
+    $action = $routes[$route]['action'];
+   
+    $id = $urlParts[1] ?? null;
+  
+    $controller = new $controller();
+   
+    $controller->$action(...(isset($urlParts[1]) ? [(int)$urlParts[1]] : [])); 
+} else {
+   
+    http_response_code(404);
+    echo '404 Page Not Found';
+}

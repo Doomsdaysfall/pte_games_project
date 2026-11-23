@@ -1,0 +1,18 @@
+# Checks if the Apache rewrite module is enabled before executing the rules
+<IfModule mod_rewrite.c>
+    # Enables the URL rewriting engine
+    RewriteEngine on
+
+    # Condition: Proceed only if the requested path is NOT an existing file
+    RewriteCond %{REQUEST_FILENAME} !-f
+
+    # Condition: Proceed only if the requested path is NOT an existing directory
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Rule: Routes all unmatched requests to index.php, passing the path as "url"
+    # [L] = Last rule (stops processing further rules if matched)
+    # [QSA] = Query String Append (preserves any existing GET parameters in the URL)
+    RewriteRule ^(.*)$ index.php?url=$1 [L,QSA]
+
+# Ends the rewrite module conditional block
+</IfModule>

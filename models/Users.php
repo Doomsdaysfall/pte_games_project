@@ -9,14 +9,14 @@ class Users
     private ?int $id;
     private string $name;
     private string $passwordHash;
-    private ?DateTime $createdDate;
+    private ?DateTime $createdAt;
 
-    public function __construct(?int $id, string $name, string $passwordHash, ?DateTime $createdDate = null)
+    public function __construct(?int $id, string $name, string $passwordHash, ?DateTime $createdAt = null)
     {
         $this->id = $id;
         $this->name = $name;
         $this->passwordHash = $passwordHash;
-        $this->createdDate = $createdDate;
+        $this->createdAt = $createdAt;
     }
 
     public static function fromArray(array $data): Users
@@ -24,7 +24,7 @@ class Users
         $id = $data['id'] ?? null;
         $name = $data['user_name'];
         $passwordHash = $data['password_hash'];
-        $createdDate = isset($data['created_at']) ? new DateTime($data['created_date']) : null;
+        $createdDate = isset($data['created_at']) ? new DateTime($data['created_at']) : null;
         return new Users($id, $name, $passwordHash, $createdDate);
     }
 
@@ -45,6 +45,6 @@ class Users
 
     public function getCreatedAt(): ?DateTime
     {
-        return $this->createdDate;
+        return $this->createdAt;
     }
 }

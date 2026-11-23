@@ -2,26 +2,21 @@
 <article class="custom-form">
     <div class="custom-form-header">
         <h1>Register</h1>
-        <a href="<?= BASE_URL ?>user-list" role="button">User List</a>
     </div>
     <?php if (isset($errorMessage)) { ?>
         <p class="error" role="alert"><?= htmlspecialchars($errorMessage) ?></p>
     <?php } ?>
-    <?php if (isset($user)) { ?>
-        <form method="POST" action="<?= BASE_URL?>">
-            
-            
-            <label for="name">Name</label>
-            <input type="text" name="name" id="name" value="<?= htmlspecialchars($user?->getName() ?? '') ?>" placeholder="Enter name">
+    
+        <form method="POST" action="<?= BASE_URL ?>register-store">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" required maxlength="20" <?= htmlspecialchars($username ?? '') ?> placeholder="Enter username">
 
-            <label for="email">Email</label>
-            <input type="email" name="email" id="email" value="<?= htmlspecialchars($user?->getEmail() ?? '') ?>" placeholder="Enter email">
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" required minlength = "8" placeholder="Enter password">
 
-            <button type="submit">register</button>
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" name="confirmPassword" id="confirmPassword" required minlength="8" placeholder="Confirm password">
+            
+            <button type="submit">Register</button>
         </form>
-    <?php } else { ?>
-        <div class="error" role="alert">
-            User not found.
-        </div>
-    <?php } ?>
 </article>

@@ -3,7 +3,6 @@
 namespace Controllers;
 
 use InvalidArgumentException;
-use Models\Users;
 use Services\UsersServiceInterface;
 use Services\UsersService;
 use Repositories\UsersRepository;

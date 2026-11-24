@@ -8,7 +8,7 @@ use Models\RPSMoves;
 class RPSGameService implements RPSGameServiceInterface
 {
     
-    private  function rPSCpMove(): RPSMoves
+    public function rPSCpMove(): RPSMoves
     {
         $movesArray=RPSMoves::cases();
         $move = random_int(0,count($movesArray)-1);
@@ -16,8 +16,14 @@ class RPSGameService implements RPSGameServiceInterface
     }
 
     
-    public function rPSResolve(RPSMoves $playerMove): GameResult
+    public function rPSResolve(RPSMoves $playerMove, RPSMoves $cpMove): GameResult
     {
-        $cPMove = rPSCpMove();
+        if($cpMove===$playerMove){
+            return GameResult::Draw;
+        }elseif($playerMove->beats($cpMove)){
+            return GameResult::Win;
+        }else{
+            return GameResult::Lose;
+        }
     }
 }

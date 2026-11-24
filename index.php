@@ -1,9 +1,9 @@
 <?php
-
+session_start();
 require_once 'autoloader.php';
 require_once 'config/config.php';
 
-session_start();
+
 use Controllers\UsersController;
 use Controllers\HomeController;
 
@@ -15,6 +15,9 @@ $routes = [
     '' => ['controller' => HomeController::class, 'action' => 'index'],
     'register-create' => ['controller' => UsersController::class, 'action' => 'createUser'],
     'register-store' => ['controller' => UsersController::class, 'action' => 'storeUser'],
+    'login' => ['controller' => UsersController::class, 'action' => 'login'],
+    'login-store' => ['controller' => UsersController::class,'action' => 'loginStore'],
+    'logout' => ['controller' => UsersController::class,'action' => 'logout'] 
 ];
 
 $route = $urlParts[0] ?? '';

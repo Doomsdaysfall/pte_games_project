@@ -3,6 +3,7 @@
 namespace Controllers;
 
 use InvalidArgumentException;
+use Models\Users;
 use Services\UsersServiceInterface;
 use Services\UsersService;
 use Repositories\UsersRepository;
@@ -42,5 +43,31 @@ class UsersController extends BaseController
             $this -> renderView('register',['errorMessage' => $e->getMessage(),'username'=> $username]);
         }
         
+    }
+
+    public function login(): void
+    {
+        $this -> renderView('login');
+    }
+
+    public function loginStore(): void
+    {
+        $username = trim($_POST['username']?? '');
+        $password = trim($_POST['password']?? '');
+        $user = $this->usersService->login($username,$password);
+        if($user === null){
+            $this->renderView('login',['errorMessage'=>"The username or password is invalid!",'username'=>$username]);exit;
+        }
+        session_regenerate_id(true);
+        $_SESSION['userId'] = $user->getId();
+        $_SESSION['userName'] = $user->getName();
+        header('Location:'.BASE_URL.'');exit;
+    }
+
+    public function logout(): void
+    {
+        $_SESSION = [];
+        session_destroy();
+        header('Location:' . BASE_URL.'login');exit;
     }
 }

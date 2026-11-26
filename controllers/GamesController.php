@@ -55,6 +55,7 @@ class GamesController extends BaseController
             error_log($e->getMessage());
             $notice='Apoligies, we werent able to save this result.';
         }
+<<<<<<< HEAD
         $this->renderView('results',['failedSave'=>$notice,'playerMove'=>$playerMove->value,
             'cpMove'=>$cpMove->value,'result'=>$result->value,'fromURL'=>'rps','game'=>"Rock Paper Scissors"]);
         

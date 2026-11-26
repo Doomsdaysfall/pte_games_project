@@ -55,6 +55,8 @@ class GamesController extends BaseController
             error_log($e->getMessage());
             $notice='Apoligies, we werent able to save this result.';
         }
+        $this->renderView('results',['notice'=>$notice,'playerMove'=>$playerChoice,
+            'cpMove'=>$cpMove->value,'result'=>$result->value]);
         
     }
     

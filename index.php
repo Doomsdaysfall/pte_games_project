@@ -3,7 +3,7 @@ session_start();
 require_once 'autoloader.php';
 require_once 'config/config.php';
 
-
+use Controllers\GamesController;
 use Controllers\UsersController;
 use Controllers\HomeController;
 
@@ -17,7 +17,9 @@ $routes = [
     'register-store' => ['controller' => UsersController::class, 'action' => 'storeUser'],
     'login' => ['controller' => UsersController::class, 'action' => 'login'],
     'login-store' => ['controller' => UsersController::class,'action' => 'loginStore'],
-    'logout' => ['controller' => UsersController::class,'action' => 'logout'] 
+    'logout' => ['controller' => UsersController::class,'action' => 'logout'], 
+    'rps' => ['controller' => GamesController::class,'action' => 'rPSShow'],
+    'rps-play' => ['controller' => GamesController::class, 'action' => 'rPSPlay']
 ];
 
 $route = $urlParts[0] ?? '';

@@ -1,3 +1,7 @@
+<?php
+
+use Controllers\BaseController;
+?>
 <!DOCTYPE html>
 <html lang="en">
 <!-- Have copied professors layout so I have basic structure, need to redfine and add as need for project in later commits--> 
@@ -18,8 +22,10 @@
             <div class="logo">Logo here</div>
             <ul>
 				<li><a href="<?= BASE_URL ?>"><i class="fas fa-home"></i><span>Home</span></a></li>
-                <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-user"></i><span>Register</span></a></li>
-                <li><a href="<?= BASE_URL ?>login"><i class="fas fa-ad"></i><span>Login</span></a></li>
+                <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-register"></i><span>Register</span></a></li>
+                <li><a href="<?= BASE_URL ?>login"><i class="fas fa-login"></i><span>Login</span></a></li>
+                <li><a href="<?= BASE_URL ?>rps"><i class="fas fa-rps"><span>Rock Paper Scissors</span></a></li>
+                <li><a href="<?= BASE_URL ?>logout"><i class="fas fa-logout"><span>Logout</span></a></li>
             </ul>
         </nav>
     </aside>
@@ -33,8 +39,10 @@
         <nav id="menu" class="floating-menu" popover="auto" aria-label="Main navigation">
             <ul>
                 <li><a href="<?= BASE_URL ?>"><i class="fas fa-home"></i><span>Home</span></a></li>
-                <li><a href="<?= BASE_URL ?>register"><i class="fas fa-user"></i><span>Register</span></a></li>
-                <li><a href="<?= BASE_URL ?>login"><i class="fas fa-ad"></i><span>Login</span></a></li>
+                <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-register"></i><span>Register</span></a></li>
+                <li><a href="<?= BASE_URL ?>login"><i class="fas fa-login"></i><span>Login</span></a></li>
+                <li><a href="<?= BASE_URL ?>rps"><i class="fas fa-rps"><span>Rock Paper Scissors</span></a></li>
+                <li><a href="<?= BASE_URL ?>logout"><i class="fas fa-logout"><span>Logout</span></a></li>
             </ul>
         </nav>
     </header>

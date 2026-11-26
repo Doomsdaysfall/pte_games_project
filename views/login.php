@@ -15,5 +15,6 @@
             <input type="password" name="password" id="password" required minlength = "8" placeholder="Enter password">
             
             <button type="submit">Login</button>
+            <!--<button type="submit">Register</button>-->
         </form>
 </article>

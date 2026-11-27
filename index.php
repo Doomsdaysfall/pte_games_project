@@ -19,7 +19,9 @@ $routes = [
     'login-store' => ['controller' => UsersController::class,'action' => 'loginStore'],
     'logout' => ['controller' => UsersController::class,'action' => 'logout'], 
     'rps' => ['controller' => GamesController::class,'action' => 'rPSShow'],
-    'rps-play' => ['controller' => GamesController::class, 'action' => 'rPSPlay']
+    'rps-play' => ['controller' => GamesController::class, 'action' => 'rPSPlay'],
+    'gtn' => ['controller' => GamesController::class, 'action' => 'gTNShow'],
+    'gtn-play' => ['controller'=>GamesController::class, 'action' => 'gTNPlay']
 ];
 
 $route = $urlParts[0] ?? '';

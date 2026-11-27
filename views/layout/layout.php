@@ -25,6 +25,7 @@ use Controllers\BaseController;
                 <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-register"></i><span>Register</span></a></li>
                 <li><a href="<?= BASE_URL ?>login"><i class="fas fa-login"></i><span>Login</span></a></li>
                 <li><a href="<?= BASE_URL ?>rps"><i class="fas fa-rps"><span>Rock Paper Scissors</span></a></li>
+                <li><a href="<?= BASE_URL ?>gtn"><i class="fas fa-gtn"><span>Guess The Number</span></a></li>
                 <li><a href="<?= BASE_URL ?>logout"><i class="fas fa-logout"><span>Logout</span></a></li>
             </ul>
         </nav>
@@ -42,6 +43,7 @@ use Controllers\BaseController;
                 <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-register"></i><span>Register</span></a></li>
                 <li><a href="<?= BASE_URL ?>login"><i class="fas fa-login"></i><span>Login</span></a></li>
                 <li><a href="<?= BASE_URL ?>rps"><i class="fas fa-rps"><span>Rock Paper Scissors</span></a></li>
+                <li><a href="<?= BASE_URL ?>gtn"><i class="fas fa-gtn"><span>Guess the number</span></a></li>
                 <li><a href="<?= BASE_URL ?>logout"><i class="fas fa-logout"><span>Logout</span></a></li>
             </ul>
         </nav>

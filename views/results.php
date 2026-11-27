@@ -12,13 +12,13 @@
         <p class="error" role = "alert"><?= htmlspecialchars($failedSave) ?></p>
     <?php }?>
     <?php if(isset($cpMove)) { ?>
-        <p class="info" role = "info">Computer chose<?= htmlspecialchars($cpMove) ?></p>
+        <p class="info" role = "status">Computer: <?= htmlspecialchars($cpMove) ?></p>
     <?php }?>
     <?php if(isset($playerMove)) { ?>
-        <p class="info" role = "info">You chose<?= htmlspecialchars($playerMove) ?></p>
+        <p class="info" role = "status">Player: <?= htmlspecialchars($playerMove) ?></p>
     <?php }?>
     <?php if(isset($result)) { ?>
-        <p class="info" role = "info">You <?= htmlspecialchars($result) ?></p>
+        <p class="info" role = "status">You <?= htmlspecialchars($result) ?></p>
     <?php }?>
     <?php if(isset($fromURL)) {?>
      <a href="<?= BASE_URL ?><?= htmlspecialchars($fromURL) ?>" role="button">

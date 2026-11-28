@@ -21,7 +21,8 @@ $routes = [
     'rps' => ['controller' => GamesController::class,'action' => 'rPSShow'],
     'rps-play' => ['controller' => GamesController::class, 'action' => 'rPSPlay'],
     'gtn' => ['controller' => GamesController::class, 'action' => 'gTNShow'],
-    'gtn-play' => ['controller'=>GamesController::class, 'action' => 'gTNPlay']
+    'gtn-play' => ['controller'=>GamesController::class, 'action' => 'gTNPlay'],
+    'leaderboard' => ['controller'=>GamesController::class, 'action' => 'leaderboard'],
 ];
 
 $route = $urlParts[0] ?? '';

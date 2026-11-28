@@ -15,4 +15,9 @@ class GameResultsService implements GameResultsServiceInterface
         $gameResult = new GameResults(null,$userId,$gameId,$result,null);
             return $this->gameResultsRepository->insert($gameResult);
     }
+
+    public function leaderboard(int $gameId): array
+    {
+        return $this->gameResultsRepository->leaderBoard($gameId);
+    }
 }

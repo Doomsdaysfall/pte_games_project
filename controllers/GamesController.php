@@ -124,9 +124,8 @@ class GamesController extends BaseController
 
     public function leaderboard(): void
     {   
-        $_SESSION['rpsBoard']=$this->gameResultsService->leaderboard(self::GTNGAMEID);
-        $_SESSION['gtnBoard']=$this->gameResultsService->leaderboard(self::RPSGAMEID);
-        $this->getLoggedInUserId(); 
-        $this->renderView('leaderboard');
+        $this->getLoggedInUserId();
+        $this->renderView('leaderboard',['gtnBoard'=> $this->gameResultsService->leaderboard(self::GTNGAMEID),
+            'rpsBoard'=>$this->gameResultsService->leaderboard(self::RPSGAMEID)]);
     }  
 }

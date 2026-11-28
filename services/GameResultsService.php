@@ -18,6 +18,6 @@ class GameResultsService implements GameResultsServiceInterface
 
     public function leaderboard(int $gameId): array
     {
-        return $this->gameResultsRepository->leaderBoard($gameId);
+        return $this->gameResultsRepository->leaderboard($gameId);
     }
 }

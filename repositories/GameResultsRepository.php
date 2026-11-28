@@ -4,7 +4,6 @@ namespace Repositories;
 
 use Database\Database;
 use Models\GameResults;
-use Override;
 use PDO;
 
 class GameResultsRepository implements GameResultsRepositoryInterface
@@ -19,11 +18,11 @@ class GameResultsRepository implements GameResultsRepositoryInterface
     }
 
     
-    public function leaderBoard(int $gameId): array
+    public function leaderboard(int $gameId): array
     {
         $query = "SELECT `users`.`user_name`,
-		            SUM(`game_results`.`result`='win') 	
-                    AS wins, COUNT(*) AS played 
+		            SUM(`game_results`.`result`='win') 	AS wins, 
+                    COUNT(*) AS played 
 	                FROM `game_results` 
 	                JOIN `users` ON `game_results`.`user_id` = `users`.`id` 
                     WHERE `game_results`.`game_id`= :gameId 

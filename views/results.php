@@ -18,7 +18,7 @@
         <p class="info" role = "status">Player: <?= htmlspecialchars($playerMove) ?></p>
     <?php }?>
     <?php if(isset($result)) { ?>
-        <p class="info" role = "status">You <?= htmlspecialchars($result) ?></p>
+        <p class="info result result-<?= htmlspecialchars($result) ?>" role = "status">You <?= htmlspecialchars($result) ?></p>
     <?php }?>
     <?php if(isset($fromURL)) {?>
      <a href="<?= BASE_URL ?><?= htmlspecialchars($fromURL) ?>" role="button">

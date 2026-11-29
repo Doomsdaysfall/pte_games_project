@@ -8,8 +8,8 @@
     <?php } ?>
     
         <form method="POST" action="<?= BASE_URL ?>rps-play">
-            <button type = "submit" name="move" value = 'rock'>Rock</button>
-            <button type = "submit" name="move" value = 'paper'>Paper</button>
-            <button type = "submit" name="move" value = 'scissors'>Scissors</button>
+            <button type = "submit" class="move" name="move" value = 'rock'>Rock</button>
+            <button type = "submit" class="move" name="move" value = 'paper'>Paper</button>
+            <button type = "submit" class="move" name="move" value = 'scissors'>Scissors</button>
         </form>
 </article>

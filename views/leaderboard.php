@@ -7,7 +7,7 @@
     <?php } ?>
 
     <h3>Rock Paper Scissors</h3>
-    <table>
+    <table class="table leaderboard">
         <thead>
         <tr>
         <th>Username</th>
@@ -26,9 +26,9 @@
         </tr> 
     <?php }} ?>
         </tbody>
-    </table>
+    </table >
     <h3>Guess The Number</h3>
-    <table>
+    <table class="table leaderboard">
         <thead>
         <tr>
         <th>Username</th>
@@ -38,7 +38,7 @@
         </thead>
         <tbody>
     <?php $gtnBoard = $gtnBoard ?? [];if(empty($gtnBoard)){ ?>
-            <tr><td colspan="3"> games played yet</td></tr>
+            <tr><td colspan="3">No games played yet</td></tr>
     <?php }else{ foreach($gtnBoard as $row){?>
         <tr>
             <td><?= htmlspecialchars((string)$row['user_name']) ?></td>

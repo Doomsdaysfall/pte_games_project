@@ -16,7 +16,7 @@
     
         <form method="POST" action="<?= BASE_URL ?>gtn-play">
             <label for="guess">Guess</label>
-            <input type="text" inputmode="numeric" name="guess" id="guess" placeholder="A number between 1 and 1000">
-            <button type="submit">Guess</button>
+            <input type="text" inputmode="numeric" name="guess" class="guess" placeholder="A number between 1 and 1000">
+            <button class="guessbtn" type="submit">Guess</button>
         </form>
 </article>

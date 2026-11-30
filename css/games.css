@@ -79,5 +79,9 @@ a:visited{
     border-color: var(--leaderboard-border);
     color: white; 
 }
+
+.floating-menu{
+    background-color: orange;
+}
  
 

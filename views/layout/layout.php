@@ -46,13 +46,13 @@ use Controllers\BaseController;
             <ul>
                 <li><a href="<?= BASE_URL ?>"><i class="fas fa-home"></i><span>Home</span></a></li>
                 <?php if(!isset($_SESSION['userId'])){  ?>
-                <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-register"></i><span>Register</span></a></li>
-                <li><a href="<?= BASE_URL ?>login"><i class="fas fa-login"></i><span>Login</span></a></li>
+                <li><a href="<?= BASE_URL ?>register-create"><i class="fas fa-user-plus"></i><span>Register</span></a></li>
+                <li><a href="<?= BASE_URL ?>login"><i class="fas fa-right-to-bracket"></i><span>Login</span></a></li>
                 <?php } if(isset($_SESSION['userId'])){ ?>
-                <li><a href="<?= BASE_URL ?>rps"><i class="fas fa-rps"></i><span>Rock Paper Scissors</span></a></li>
-                <li><a href="<?= BASE_URL ?>gtn"><i class="fas fa-gtn"></i><span>Guess the number</span></a></li>
-                <li><a href="<?= BASE_URL ?>leaderboard"><i class="fas fa-leaderboard"></i><span>Leaderboard</span></a></li>
-                <li><a href="<?= BASE_URL ?>logout"><i class="fas fa-logout"></i><span>Logout</span></a></li>
+                <li><a href="<?= BASE_URL ?>rps"><i class="fas fa-hand-scissors"></i><span>Rock Paper Scissors</span></a></li>
+                <li><a href="<?= BASE_URL ?>gtn"><i class="fas fa-hashtag"></i><span>Guess the number</span></a></li>
+                <li><a href="<?= BASE_URL ?>leaderboard"><i class="fas fa-trophy"></i><span>Leaderboard</span></a></li>
+                <li><a href="<?= BASE_URL ?>logout"><i class="fas fa-right-from-bracket"></i><span>Logout</span></a></li>
                 <?php } ?>
             </ul>
         </nav>
